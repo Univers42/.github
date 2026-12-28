@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./matoa-logo.jpg" alt="Matoa — six hand-drawn faces form a bunch of fruit above the Matoa wordmark" width="270" height="270">
+<img src="./univers42-emblem.jpg" alt="Univers42 — a cosmic grape cluster with collaborators and an orbital ring" width="180" height="180">
+
+<img src="./univers42-banner.jpg" alt="Univers42 — cosmic orbit banner" width="800">
 
 ### The Open Software House.
 
@@ -8,10 +10,10 @@
 
 We build open-source tools together. Bring a problem you want to solve, try a project, or help someone ship their first contribution.
 
-<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/JOIN_MATOA-1A1713?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Join Matoa"></a>
-<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/MEET_THE_COMMUNITY-FBF7EE?style=for-the-badge&logo=discord&logoColor=1A1713" alt="Meet the community on Discord"></a>
+<a href="https://github.com/orgs/Univers42/discussions/3"><img src="https://img.shields.io/badge/JOIN_UNIVERS42-713FCE?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Join Univers42"></a>
+<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/MEET_THE_COMMUNITY-17122D?style=for-the-badge&logo=discord&logoColor=FBF7EE" alt="Meet the community on Discord"></a>
 
-[Explore our projects](https://github.com/orgs/matoalabs/repositories) · [Find an open issue](https://github.com/search?q=org%3Amatoalabs+is%3Aopen+is%3Aissue&type=issues) · [Share an idea](https://github.com/orgs/matoalabs/discussions)
+[Explore our projects](https://github.com/orgs/Univers42/repositories) · [Find an open issue](https://github.com/search?q=org%3AUnivers42+is%3Aopen+is%3Aissue&type=issues) · [Share an idea](https://github.com/orgs/Univers42/discussions)
 
 </div>
 
@@ -21,11 +23,11 @@ We build open-source tools together. Bring a problem you want to solve, try a pr
 
 Too many useful tools become inaccessible because of cost, restricted platforms or unnecessary complexity.
 
-Matoa is an independent international engineering collective exploring a better way: build focused software openly, make it useful to real people, and share what we learn.
+Univers42 is an independent international engineering collective exploring a better way: build focused software openly, make it useful to real people, and share what we learn.
 
 From micro-software and reusable libraries to ambitious infrastructure, our goal is to create practical open-source alternatives where there is a real need — not simply another portfolio project.
 
-**Different minds. Shared purpose.** Our emblem brings six faces together on one branch. A project here can start with one person spotting a problem, another writing a fix and a third testing it on a machine the first two don’t have.
+**Different minds. Shared purpose.** Our emblem brings different people together in a constellation of ideas. A project here can start with one person spotting a problem, another writing a fix and a third testing it on a machine the first two don’t have.
 
 ## A laboratory for ideas that work
 
@@ -33,7 +35,7 @@ From micro-software and reusable libraries to ambitious infrastructure, our goal
 | --- | --- | --- |
 | Identify a real problem, an inaccessible tool or a need in the community. | Work with others to develop a focused, documented and open solution. | Listen to users, test, review and iterate toward reliable software. |
 
-We welcome projects in systems programming, developer tools, automation, web applications, cybersecurity, infrastructure, AI engineering and beyond. No particular language or technology defines Matoa.
+We welcome projects in systems programming, developer tools, automation, web applications, cybersecurity, infrastructure, AI engineering and beyond. No particular language or technology defines Univers42.
 
 ## Engineering with intention
 
@@ -62,11 +64,11 @@ You don't need a particular degree, job title, school or level of experience to 
 ## Start with one contribution.
 
 1. **[Meet the community](https://discord.gg/hGDRBpndNu)** — tell us what you're interested in.
-2. **[Explore the repositories](https://github.com/orgs/matoalabs/repositories)** — find something that helps solve a problem you care about.
-3. **[Introduce yourself](https://github.com/orgs/matoalabs/discussions/3)** or **[find an open issue](https://github.com/search?q=org%3Amatoalabs+is%3Aopen+is%3Aissue&type=issues)** — ask a question, suggest an improvement or offer to help.
+2. **[Explore the repositories](https://github.com/orgs/Univers42/repositories)** — find something that helps solve a problem you care about.
+3. **[Introduce yourself](https://github.com/orgs/Univers42/discussions/3)** or **[find an open issue](https://github.com/search?q=org%3AUnivers42+is%3Aopen+is%3Aissue&type=issues)** — ask a question, suggest an improvement or offer to help.
 4. Work with the project maintainers, agree on the scope, and make your first contribution.
 
-Have an idea that doesn't exist here yet? **[Let's discuss it.](https://github.com/orgs/matoalabs/discussions)**
+Have an idea that doesn't exist here yet? **[Let's discuss it.](https://github.com/orgs/Univers42/discussions)**
 
 ---
 
@@ -74,10 +76,10 @@ Have an idea that doesn't exist here yet? **[Let's discuss it.](https://github.c
 
 ### Your next great project might start here.
 
-<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/BUILD_WITH_US-1A1713?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Build with Matoa"></a>
+<a href="https://github.com/orgs/Univers42/discussions/3"><img src="https://img.shields.io/badge/BUILD_WITH_US-713FCE?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Build with Univers42"></a>
 
-[GitHub Discussions](https://github.com/orgs/matoalabs/discussions) · [Discord](https://discord.gg/hGDRBpndNu) · [WhatsApp](https://chat.whatsapp.com/GRnacM2PVBk75UeaFkQ8ir) · [LinkedIn community](https://www.linkedin.com/groups/42835490/)
+[GitHub Discussions](https://github.com/orgs/Univers42/discussions) · [Discord](https://discord.gg/hGDRBpndNu) · [WhatsApp](https://chat.whatsapp.com/GRnacM2PVBk75UeaFkQ8ir) · [LinkedIn community](https://www.linkedin.com/groups/42835490/)
 
-<sub>Originally Univers42, born from a culture of peer learning. Matoa is independent and is not affiliated with the 42 school. Our GitHub namespace is matoalabs.</sub>
+<sub>Born from a culture of peer learning. Univers42 is independent and is not affiliated with the 42 school.</sub>
 
 </div>
