@@ -1,207 +1,87 @@
 <div align="center">
 
-# 🚀 JOIN THE UNIVERS42 COMMUNITY
+<img src="./universe-logo.png" alt="Universe — interlocking U mark" width="128" height="128">
 
-### Build real software. Meet your next collaborators. Grow as an engineer.
+# UNIVERSE
 
-**We're building ambitious software projects with developers from around the world. Come build with us!**
+### Independent minds. Exceptional engineering.
 
-<br>
+**A global home for people who want to build software that matters.**
 
-<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/💬_JOIN_OUR_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Univers42 Discord community"></a>
+We collaborate to make useful, accessible, open-source software — from a tiny command-line tool to an entire engineering system.
 
-<a href="https://chat.whatsapp.com/GRnacM2PVBk75UeaFkQ8ir"><img src="https://img.shields.io/badge/📱_JOIN_OUR_WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join the Univers42 WhatsApp community"></a>
+<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/JOIN_UNIVERSE-111111?style=for-the-badge&logo=discord&logoColor=white" alt="Join Universe on Discord"></a>
+<a href="https://github.com/orgs/Univers42/discussions/3"><img src="https://img.shields.io/badge/INTRODUCE_YOURSELF-333333?style=for-the-badge&logo=github&logoColor=white" alt="Introduce yourself in GitHub Discussions"></a>
 
-<a href="https://www.linkedin.com/groups/42835490/"><img src="https://img.shields.io/badge/💼_CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Univers42 on LinkedIn"></a>
-
-<br>
-
-**Your next project, collaborator or opportunity could start here.**
+[Explore our projects](https://github.com/orgs/Univers42/repositories) · [Find a contribution](https://github.com/search?q=org%3AUnivers42+is%3Aopen+is%3Aissue&type=issues) · [Propose an idea](https://github.com/orgs/Univers42/discussions)
 
 </div>
 
 ---
 
-<div align="center">
+## Good software belongs to everyone.
 
-# 🌌 Univers42
+Why should access to great tools depend on a subscription, a specific platform, or the size of your company?
 
-### An Independent Engineering Community
+Universe is an independent, international engineering collective. We bring together people who believe software should be useful, understandable, adaptable and built to last.
 
-**Build real software. Share knowledge. Grow together.**
+Our ambition is to create an ecosystem of focused open-source projects: tools that solve real problems, reusable components that help others build faster, and accessible alternatives to proprietary software where there is a genuine need.
 
-[![42 Madrid](https://img.shields.io/badge/42-Madrid-000000?style=for-the-badge&logo=42&logoColor=white)](https://www.42madrid.com/en/)
-![Open Source](https://img.shields.io/badge/Open%20Source-Collaboration-success?style=for-the-badge)
-![Engineering](https://img.shields.io/badge/Engineering-First-blue?style=for-the-badge)
+**Small by design. Ambitious by nature. Better together.**
 
-</div>
+## What happens here?
 
----
+| Discover | Build | Improve |
+| --- | --- | --- |
+| Identify a real problem, an inaccessible tool or an opportunity to make technology easier to use. | Form a team, experiment and develop a focused solution with an open, documented approach. | Test, review, maintain and learn from feedback. Turn useful experiments into projects others can trust. |
 
-## 🌍 What is Univers42?
+There is room for libraries, CLI tools, web applications, systems and infrastructure, automation, cybersecurity, AI engineering and experimental research. A small project that solves one problem brilliantly belongs here just as much as an ambitious platform.
 
-Univers42 is an independent community of developers, students and engineers collaborating to build **real software, reusable tools and ambitious products.**
+## Engineering, with intention
 
-We go beyond academic exercises to experience what software engineering looks like in real collaborative environments.
+Our standards are not an entry exam. They are what we work toward together.
 
-Our goal is simple: create an ecosystem where people can build meaningful software, share knowledge, develop their engineering skills and connect with others who share their ambition.
+- **Open by design.** Use appropriate open-source licenses, share knowledge and make it possible for others to contribute.
+- **Useful by default.** Start with a genuine need, challenge assumptions and build the simplest solution that works.
+- **Quality through evidence.** Favor clear architecture, reproducible builds, tests, security-conscious decisions and meaningful documentation.
+- **Collaborative by nature.** Review ideas and code respectfully; keep discussions and technical decisions accessible to the people doing the work.
+- **Always improving.** Welcome feedback from users and contributors, own mistakes and iterate.
 
-### 💡 Our Philosophy
+We welcome different technologies and development workflows, including responsible AI-assisted development. What matters is understanding the work, reviewing it and taking responsibility for its quality.
 
-- Build things that solve problems.
-- Improve what already exists.
-- Share knowledge and challenge ideas.
-- Turn interesting discussions into actual projects.
-- Help each other grow as engineers.
+## Your place in Universe
 
-> Companies value people who can collaborate, identify problems, propose solutions and contribute to existing engineering environments.
->
-> **Don't just learn how to complete projects. Learn how to build software that others can use, understand and improve.**
+You don't need a particular degree, job title, school or level of experience to participate.
 
-## 🧠 Our Philosophy on Engineering
+| If you enjoy… | You can help by… |
+| --- | --- |
+| Building software | Implementing a feature, creating a tool or exploring an idea. |
+| Design & usability | Making tools intuitive, accessible and enjoyable to use. |
+| Systems & infrastructure | Improving deployment, automation, reliability and performance. |
+| Testing & security | Finding defects, reviewing changes and strengthening projects. |
+| Writing & mentoring | Improving documentation, sharing knowledge and welcoming newcomers. |
 
-We are technology-agnostic and open-minded.
+Contribute because a project interests you, learn from engineers with different perspectives, and build a body of work you're proud to share. We value constructive collaboration, not inflated portfolios or artificial activity.
 
-Whether you prefer traditional programming, AI-assisted development, agentic workflows or manual coding, **we don't judge the methodology; we care about the engineering outcome.**
+## Start with one contribution
 
-What matters to us:
+1. **[Meet the community](https://discord.gg/hGDRBpndNu)** — tell us what you're interested in and meet potential collaborators.
+2. **[Explore the repositories](https://github.com/orgs/Univers42/repositories)** — find something that interests you.
+3. **[Join the introduction discussion](https://github.com/orgs/Univers42/discussions/3)** or **[find an open issue](https://github.com/search?q=org%3AUnivers42+is%3Aopen+is%3Aissue&type=issues)** — ask a question, suggest an improvement or offer to help.
+4. Work with the project maintainers, agree on the scope and make your first contribution.
 
-- 🏗️ Good architecture and maintainability.
-- 🔄 Reproducibility and scalability.
-- 🧪 Testing, reliability and documentation.
-- 💬 Open discussions and constructive criticism.
-- 🚀 Continuous improvement and experimentation.
-
-You don't need to start with a perfect implementation. You need to be willing to make it better.
-
-**Found something that could be improved? Propose it. Missing something? Let's build it.**
-
-## 🛠️ What Can You Build?
-
-There are no predefined technological or thematic restrictions.
-
-If it brings value, solves a problem or explores an interesting engineering challenge, it belongs here.
-
-| Field | Examples |
-|---|---|
-| 🧩 Software Components | Libraries, frameworks, plugins, SDKs |
-| 🚀 Products | SaaS, B2B platforms, business applications |
-| ⚙️ Systems & Infrastructure | Networking, operating systems, DevOps, automation |
-| 🤖 AI & Agentic Engineering | Agents, harnesses, orchestration, AI applications |
-| 🎮 Experimental Projects | Games, cybersecurity, research, prototypes |
-
-From a small reusable function to an entire software platform: **we welcome ambitious ideas and practical solutions.**
-
-## 👥 Who Are We Looking For?
-
-You don't need to be an expert. Junior developers, intermediate engineers, students and experienced professionals are welcome.
-
-### 💻 Technical Interests
-
-- Software engineering & architecture
-- AI engineering & agentic development
-- Cybersecurity
-- QA & testing
-- Systems programming & infrastructure
-- Full-stack & backend development
-- DevOps & automation
-
-### ❤️ Personal Qualities
-
-We appreciate people who:
-
-- Enjoy exchanging ideas and sharing knowledge.
-- Question existing solutions.
-- Accept constructive criticism.
-- Take initiative and turn ideas into action.
-- Respect other contributors and their work.
-- Understand that collaboration is an engineering skill.
-
-### 🚫 What We Don't Want
-
-- Toxic behaviour and unnecessary ego.
-- People unwilling to communicate or collaborate.
-- Dogmatic attitudes towards technologies and methodologies.
-- People who criticize everything but never contribute.
-- Projects created exclusively to inflate portfolios.
-
-**High standards, yes. Gatekeeping, no.**
-
-## 🤝 What We Expect From You
-
-Being part of Univers42 means contributing with intention.
-
-We don't expect daily contributions or a fixed number of hours. We do expect people to:
-
-- 💬 Participate in discussions.
-- 📝 Document projects and technical decisions.
-- 🔍 Be open to feedback and improvements.
-- 🧑‍🤝‍🧑 Respect and support other contributors.
-- 🎯 Take ownership of the work they undertake.
-
-> You don't have to contribute every day. Just make your contributions count.
-
-## 🎁 What Do You Get in Return?
-
-We're offering more than another place to publish your code.
-
-We're building an ecosystem where your work can become part of your professional journey.
-
-| Benefit | What it means |
-|---|---|
-| 📢 Visibility | Opportunities to feature your projects on Univers42's LinkedIn and communication channels. |
-| 🌐 Networking | Connect with developers, engineers, companies and potential collaborators. |
-| 🏗️ Experience | Work on real software products and collaborative engineering projects. |
-| 🧠 Growth | Exchange knowledge, receive feedback and improve your technical skills. |
-| 💼 Opportunities | Build a stronger professional track record and increase your exposure to potential employers. |
-| 🚀 Entrepreneurship | Explore ideas, collaborate on products and potentially build your own startup. |
-
-As Univers42 grows, we want our contributors to grow with it.
-
-**Your work deserves to be seen. We want to help make that happen.**
-
-## 💬 How We Collaborate
-
-We use different platforms for different purposes.
-
-| Platform | Purpose |
-|---|---|
-| 🐙 GitHub | Code, documentation, issues, pull requests and technical discussions. |
-| 💬 Discord | Community conversations, informal exchanges and voice meetings. |
-| ⚡ Slack | Project coordination where appropriate. |
-
-### Why GitHub Discussions?
-
-We strongly encourage using GitHub Discussions as our central knowledge hub.
-
-Architectural decisions and technical discussions shouldn't disappear into private conversations.
-
-Keeping knowledge close to the code makes projects easier to understand, maintain and contribute to.
-
-## 🚀 Getting Involved
-
-Getting started is simple:
-
-1. 🔎 Explore our repositories.
-2. 💡 Find a project that interests you.
-3. 👋 Introduce yourself and your ideas.
-4. 💬 Join existing discussions.
-5. 🛠️ Propose a new project or contribute to an existing one.
-
-You don't need a perfect roadmap or an established product.
-
-**Bring your curiosity, your ideas and your willingness to build.**
+Have an idea that doesn't exist here yet? **[Let's discuss it.](https://github.com/orgs/Univers42/discussions)**
 
 ---
 
 <div align="center">
 
-# 🌌 Build Beyond the Curriculum.
+### The next great tool might start with you.
 
-### Learn together. Build together. Grow together.
+<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/BUILD_WITH_US-111111?style=for-the-badge&logo=discord&logoColor=white" alt="Build with Universe"></a>
 
-**Welcome to Univers42! 🚀**
+[GitHub Discussions](https://github.com/orgs/Univers42/discussions) · [WhatsApp](https://chat.whatsapp.com/GRnacM2PVBk75UeaFkQ8ir) · [LinkedIn community](https://www.linkedin.com/groups/42835490/)
 
-<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/START_BUILDING_WITH_US-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Start building with Univers42 on Discord"></a>
+<sub>Originally Univers42, born from a culture of peer learning. Universe is an independent community and is not affiliated with GitHub's Universe event or the 42 school. Existing repositories and links remain under the Univers42 GitHub namespace.</sub>
 
 </div>
