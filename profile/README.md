@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./univers42-emblem.jpg" alt="Univers42 — a cosmic grape cluster with collaborators and an orbital ring" width="180" height="180">
-
 <img src="./univers42-banner.jpg" alt="Univers42 — cosmic orbit banner" width="800">
 
 ### The Open Software House.
