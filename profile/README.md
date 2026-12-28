@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="./matoa-logo.jpg" alt="Matoa — seed-inspired M monogram" width="128" height="128">
-
-# MATOA
+<img src="./matoa-logo.jpg" alt="Matoa — six hand-drawn faces form a bunch of fruit above the Matoa wordmark" width="270" height="270">
 
 ### The Open Software House.
 
 **Great software belongs to everyone.**
 
-A global collective building useful, accessible open-source software — one small tool, one good idea and one thoughtful contribution at a time.
+We build open-source tools together. Bring a problem you want to solve, try a project, or help someone ship their first contribution.
 
-<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/JOIN_MATOA-112B23?style=for-the-badge&logo=github&logoColor=F6F1E4" alt="Join Matoa"></a>
-<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/MEET_THE_COMMUNITY-2B493D?style=for-the-badge&logo=discord&logoColor=F6F1E4" alt="Meet the community on Discord"></a>
+<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/JOIN_MATOA-1A1713?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Join Matoa"></a>
+<a href="https://discord.gg/hGDRBpndNu"><img src="https://img.shields.io/badge/MEET_THE_COMMUNITY-FBF7EE?style=for-the-badge&logo=discord&logoColor=1A1713" alt="Meet the community on Discord"></a>
 
 [Explore our projects](https://github.com/orgs/matoalabs/repositories) · [Find an open issue](https://github.com/search?q=org%3Amatoalabs+is%3Aopen+is%3Aissue&type=issues) · [Share an idea](https://github.com/orgs/matoalabs/discussions)
 
@@ -27,7 +25,7 @@ Matoa is an independent international engineering collective exploring a better 
 
 From micro-software and reusable libraries to ambitious infrastructure, our goal is to create practical open-source alternatives where there is a real need — not simply another portfolio project.
 
-**Small by design. Ambitious by nature. Better together.**
+**Different minds. Shared purpose.** Our emblem brings six faces together on one branch. A project here can start with one person spotting a problem, another writing a fix and a third testing it on a machine the first two don’t have.
 
 ## A laboratory for ideas that work
 
@@ -76,7 +74,7 @@ Have an idea that doesn't exist here yet? **[Let's discuss it.](https://github.c
 
 ### Your next great project might start here.
 
-<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/BUILD_WITH_US-112B23?style=for-the-badge&logo=github&logoColor=F6F1E4" alt="Build with Matoa"></a>
+<a href="https://github.com/orgs/matoalabs/discussions/3"><img src="https://img.shields.io/badge/BUILD_WITH_US-1A1713?style=for-the-badge&logo=github&logoColor=FBF7EE" alt="Build with Matoa"></a>
 
 [GitHub Discussions](https://github.com/orgs/matoalabs/discussions) · [Discord](https://discord.gg/hGDRBpndNu) · [WhatsApp](https://chat.whatsapp.com/GRnacM2PVBk75UeaFkQ8ir) · [LinkedIn community](https://www.linkedin.com/groups/42835490/)
 
